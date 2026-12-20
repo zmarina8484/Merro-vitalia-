@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://merro-vitalia.com/sitemap.xml
+Host: merro-vitalia.com
